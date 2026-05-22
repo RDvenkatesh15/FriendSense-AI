@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit specific
+.streamlit/credentials.toml
+
+# Datasets and models (Optional: you might want to version models depending on size)
+# dataset/
+# models/
+# For Streamlit deployment, you might need to push models/ and dataset/ to GitHub 
+# so we will leave them unignored for this project.
+
+# IDEs
+.vscode/
+.idea/
+.ipynb_checkpoints/
