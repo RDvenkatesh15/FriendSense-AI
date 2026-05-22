@@ -86,7 +86,7 @@ if model is None:
     st.stop()
 
 # --- Sidebar Controls ---
-st.sidebar.image("https://cdn-icons-png.flaticon.com/512/3128/3128303.png", width=100)
+st.sidebar.image("assets/logo.png", width=100)
 st.sidebar.title("Behavioral Inputs")
 st.sidebar.markdown("Adjust the metrics to predict friendship strength.")
 
